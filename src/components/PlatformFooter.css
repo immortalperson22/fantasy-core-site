@@ -1,0 +1,44 @@
+.footer {
+  position: absolute;
+  bottom: 2rem;
+  left: 3rem; /* Align to the left instead of center */
+  z-index: 100;
+}
+
+.platform-list {
+  display: flex;
+  gap: 2rem; /* Tighter gap for corner placement */
+  align-items: center;
+  opacity: 0.6;
+  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer:hover .platform-list {
+  opacity: 1;
+}
+
+.platform-icon {
+  width: 28px; /* Slightly smaller for corner placement */
+  height: 28px;
+  fill: var(--text-main);
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.2));
+}
+
+.platform-icon:hover {
+  transform: translateY(-5px) scale(1.1);
+  filter: drop-shadow(0 0 15px var(--text-main));
+}
+
+.ps5-icon {
+  width: 34px;
+  height: 34px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 1.5rem;
+  }
+}
